@@ -14,7 +14,7 @@ If a _SceneInstance_ is initialized as "Headless", it will not house a _playerMa
 Libraries are universal, and as such don't need to be duplicated by sceneInstances. They are mostly designed to hold key bits of scenario data, but can also house static methods to do with their respective field. For example, the _PhysicsLibrary_ houses the method GetWorldMass(radius, density) which calculates the mass of a given world.
 
 ## Project Libraries
-While a great effort is being made to keep things organic, the old expression "don't reinvent the wheel" is very relevant here! A few key libraries have been chosen to speed production and prevent time being spent on things that have already been perfected elsewhere. I have already mentioned Lidgren, but here are a few more honorable mentions.
+While a great effort is being made to keep things organic, the old expression "don't reinvent the wheel" is very relevant here! A few key libraries have been chosen to speed production and prevent time being spent on things that have already been perfected elsewhere. 
 
 ### Lidgren
 I have chosen the network tool [Lidgren](https://github.com/lidgren/lidgren-network-gen3) to act as the network library. It is a powerful yet simple tool that is easy to understand and work with, so shouldn't need much explaining!

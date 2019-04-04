@@ -7,5 +7,8 @@ The scale is ambitious- the hope it to spread the players over a single planet a
 # Development
 Doddy's World is a labour of love, and while I fully intend to get it onto a playable platform in the future, it will inevitably progress at a slower rate than a studio developed game. That being said, if you are a hobbyist/training developer and you want to donate your time to this quirky project, I am always happy to take on new folk, in any capacity. While I don't profess to know much about anything, if you are looking to work as part of a team and perhaps learn a new skill, please don't hesitate to get in touch! 
 
+# Current State
+Currently, the game has a structured back-end system in place, setting the foundations for the gameplay features and network protocols. There are basic demos of all the major features, such as human controllers, flight models and a building suite all in place, waiting to be implemented. 
+
 ## Contact me
 You can reach me on Discord at Fishy#3400, if you have any questions about the project. 

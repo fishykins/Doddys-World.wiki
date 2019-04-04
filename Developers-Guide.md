@@ -10,14 +10,14 @@ A _SceneInstance_ is a whole scene within a scene. Typically, a build of the gam
 _SceneInstance_'s are responsible for delegating jobs, such as spawning objects, initializing the game, keeping track of key variables, debugging and more. While there are many managers in the game, most of them are only ever accessed by the instance.
 If a _SceneInstance_ is initialized as "Headless", it will not house a _playerManager_ and as such ignore anything to do with player input, cameras and ui. Servers make use of this, but in the future headless clients may also be implemented. 
 
-### Lidgren
-I have chosen the network tool [Lidgren](https://github.com/lidgren/lidgren-network-gen3) to act as the network library. It is a powerful yet simple tool that is easy to understand and work with, so shouldn't need much explaining!
-
 ### Libraries (gameObjects)
 Libraries are universal, and as such don't need to be duplicated by sceneInstances. They are mostly designed to hold key bits of scenario data, but can also house static methods to do with their respective field. For example, the _PhysicsLibrary_ houses the method GetWorldMass(radius, density) which calculates the mass of a given world.
 
 ## Project Libraries
 While a great effort is being made to keep things organic, the old expression "don't reinvent the wheel" is very relevant here! A few key libraries have been chosen to speed production and prevent time being spent on things that have already been perfected elsewhere. I have already mentioned Lidgren, but here are a few more honorable mentions.
+
+### Lidgren
+I have chosen the network tool [Lidgren](https://github.com/lidgren/lidgren-network-gen3) to act as the network library. It is a powerful yet simple tool that is easy to understand and work with, so shouldn't need much explaining!
 
 ### Iron-python in Unity
 Right off the bat, the aim has always been to give the player more control than they know what to do with. This starts by providing a modding language that can easily be accessed ingame, and applied to everything from custom keybinds to vehicle systems. Python has been chosen as this language, as it is both easy learn, and easy to compile at runtime. [Iron-Python2](https://github.com/IronLanguages/ironpython2) is the .Net version of Python that is incredibly versatile and can seamlessly integrate with C#. When compiling, you can choose what namespaces to expose to the code, allowing for very controlled access to key game methods and variables. 

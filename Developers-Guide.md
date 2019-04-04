@@ -22,12 +22,12 @@ I have chosen the network tool [Lidgren](https://github.com/lidgren/lidgren-netw
 ### Iron-python in Unity
 Right off the bat, the aim has always been to give the player more control than they know what to do with. This starts by providing a modding language that can easily be accessed ingame, and applied to everything from custom keybinds to vehicle systems. Python has been chosen as this language, as it is both easy learn, and easy to compile at runtime. [Iron-Python2](https://github.com/IronLanguages/ironpython2) is the .Net version of Python that is incredibly versatile and can seamlessly integrate with C#. When compiling, you can choose what namespaces to expose to the code, allowing for very controlled access to key game methods and variables. 
 
-## Unifish
+### Unifish
 [Unifish](https://github.com/fishykins/Unifish) is my own personal library, containing a few useful bits and bobs that are not specific to just this project. I make extensive use of the custom dataTypes and Grid3D class, as well as mesh manipulation tools. 
 
-## UMA 2 (HDRP)
+### UMA 2 (HDRP)
 [UMA](https://github.com/umasteeringgroup/UMA) is a very popular human library, initially designed to make custom humans easy to implement at a low cost. This version was branched from the high-def version, and has subsequently been modified to work within the context of Doddys world. It is a powerful tool, but takes some getting used to so if you need to work with this module, go check out its wiki page. 
 
-## Planetary Terrain
+### Planetary Terrain
 This is a placeholder asset from the store, and will not be featured for much longer. That being said, it is a useful tool for testing purposes, and contains some excellent examples as to how to use GPU for mass computation, amongst other things. I would kindly ask on the developers behalf that you do not use this for any other projects as it is a paid asset, and in my opinion well worth the ~$30 asked. 
 

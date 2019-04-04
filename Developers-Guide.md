@@ -1,8 +1,7 @@
-# Developers Guide
-## Introduction
+# Introduction
 Doddy's World is built using a set of key fundamental systems that differ quite drastically from what many Unity projects may use, so it is important to get to grips with these concepts before anything else. In this page, I will go through the fundamental backbone of the project.
 
-## Multiplayer Environment
+# Multiplayer Environment
 The main challenge in developing a multiplayer game is the inevitable difficulty in quickly testing server-client relationships. Doddy's World combats this by having both the server and client within the same unity project, and at runtime, is capable of hosting both within a single instance of the game. This means that testing can be done as if it were a singleplayer game! This is achieved through the use of _SceneInstance_ 's, which are outlined bellow.
 
 ### Scene Instances
@@ -13,7 +12,7 @@ If a _SceneInstance_ is initialized as "Headless", it will not house a _playerMa
 ### Libraries (gameObjects)
 Libraries are universal, and as such don't need to be duplicated by sceneInstances. They are mostly designed to hold key bits of scenario data, but can also house static methods to do with their respective field. For example, the _PhysicsLibrary_ houses the method GetWorldMass(radius, density) which calculates the mass of a given world.
 
-## Project Libraries
+# Project Libraries
 While a great effort is being made to keep things organic, the old expression "don't reinvent the wheel" is very relevant here! A few key libraries have been chosen to speed production and prevent time being spent on things that have already been perfected elsewhere. 
 
 ### Lidgren
